@@ -1,0 +1,2 @@
+ride_id,event_time,pickup_zone,distance_km,duration_min,payment_type,fare,prediction,deviation
+R00690,2026-10-27 08:17:31,10,1.44,7.9,cash,24.72,12.33,12.39

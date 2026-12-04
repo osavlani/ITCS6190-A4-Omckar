@@ -1,0 +1,2 @@
+ride_id,event_time,pickup_zone,distance_km,duration_min,fare,reason
+R00517,2026-10-27 08:11:50,8,0.0,18.4,20.58,zero_distance

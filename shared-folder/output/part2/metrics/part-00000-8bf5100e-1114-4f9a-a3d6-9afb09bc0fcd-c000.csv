@@ -1,0 +1,4 @@
+model,rmse,r2
+baseline,3.71,0.854
+full,1.71,0.969
+tuned,2.34,0.942

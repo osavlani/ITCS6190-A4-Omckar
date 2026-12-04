@@ -1,0 +1,4 @@
+ride_id,event_time,pickup_zone,distance_km,duration_min,payment_type,fare,prediction,deviation
+R00808,2026-10-27 08:20:41,25,1.08,4.9,card,18.61,9.66,8.95
+R00828,2026-10-27 08:20:13,1,0.0,14.8,app,21.91,14.01,7.9
+R00834,2026-10-27 08:20:36,3,9.96,27.5,card,12.06,32.76,20.7
